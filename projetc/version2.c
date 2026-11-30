@@ -138,7 +138,6 @@ date convertir_date(char chaine[]) {
   D.annee = 0;
 
   scanf(chaine, "%d/%d/%d", &D.jour, &D.mois, &D.annee);
-
   return D;
 }
 
