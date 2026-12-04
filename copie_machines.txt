@@ -1,0 +1,14 @@
+1001|Compresseur_A|Moteur|En marche|Surchauffe|5|30/11/2026;12/11/2026;20/11/2026|0
+1002|Pompe_B|Hydraulique|En marche|Aucun|0|00/00/0000|1
+1003|Convoyeur_C|Mecanique|En marche|Courroie endommagee|4|30/11/2026;18/11/2026|0
+1004|Robot_D|Automatique|En marche|Aucun|0|00/00/0000|1
+1005|Presse_E|Mecanique|En maintenance|Probleme moteur|3|21/11/2026|0
+1006|Groupe_F|Electrique|En marche|Court-circuit|5|30/11/2026;22/11/2026|1
+1007|Chariot_G|Mecanique|En marche|Aucun|0|00/00/0000|1
+1008|Tour_H|Mecanique|En maintenance|Usure outil|2|25/11/2026|0
+1009|Climatisation_I|Climatique|En marche|Fuite refrigerant|4|30/11/2026;26/11/2026|0
+1010|Generateur_J|Electrique|En marche|Aucun|0|00/00/0000|0
+1011|Ascenseur_K|Electrique|En maintenance|Panne capteur|3|27/11/2026|0
+1012|Scanner_L|Electronique|En marche|Defaut alimentation|5|01/12/2026;28/11/2026|1
+1013|Ventilateur_M|Moteur|En marche|Aucun|0|00/00/0000|0
+1014|Machine_N|Electronique|En maintenance|Carte electronique|4|29/11/2026|1
