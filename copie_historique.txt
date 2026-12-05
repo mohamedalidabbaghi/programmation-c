@@ -1,5 +1,0 @@
-Compresseur_A|30/11/2026|250.000|Ahmed|En maintenance|En marche|Surchauffe|5
-Convoyeur_C|30/11/2026|180.500|Sami|En maintenance|En marche|Courroie endommagee|4
-Groupe_F|30/11/2026|450.000|Yassine|En maintenance|En marche|Court-circuit|5
-Climatisation_I|30/11/2026|275.000|Ines|En maintenance|En marche|Fuite refrigerant|4
-Scanner_L|01/12/2026|510.000|Aucun technicien disponible|En maintenance|En marche|Defaut alimentation|5
